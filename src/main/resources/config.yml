@@ -1,0 +1,40 @@
+enabled: true
+features:
+  sprinklers:
+    enabled: true
+  greenhouse:
+    enabled: true
+  crows:
+    enabled: true
+  scarecrows:
+    enabled: true
+  soil-surveyor:
+    enabled: true
+  seasonal-death:
+    enabled: true
+  fertilizer-icons:
+    enabled: true
+greenhouse:
+  height-range: 5
+scarecrows:
+  range: 7
+  protect-chunk: false
+crows:
+  attack-chance: 0.005
+seasonal-death:
+  delay-ticks: 0
+sprinklers:
+  refill-per-water-bucket: 8
+  storage:
+    sprinkler_1: 8
+    sprinkler_2: 16
+    sprinkler_3: 32
+shop:
+  enabled: true
+  prices:
+    sprinkler_1: 3000
+    sprinkler_2: 7500
+    sprinkler_3: 15000
+    greenhouse_glass: 250
+    scarecrow: 3000
+    soil_surveyor: 500

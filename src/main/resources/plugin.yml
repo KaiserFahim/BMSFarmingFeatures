@@ -1,0 +1,16 @@
+name: BMSFarmingFeatures
+version: 1.0.0
+main: bms.farming.BMSFarmingFeatures
+api-version: '26.2'
+softdepend:
+- CustomCrops
+- ItemsAdder
+- PixelProfiler
+commands:
+  bmsfarming:
+    description: Configure and verify the Playbox farming integration
+    permission: bmsfarming.admin
+    usage: /bmsfarming [status|reload|selftest]
+permissions:
+  bmsfarming.admin:
+    default: op

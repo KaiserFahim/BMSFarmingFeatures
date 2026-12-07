@@ -1,0 +1,7 @@
+{
+  "scanner": "https://trojan-scanner.ajg0702.us/",
+  "file": "BMSFarmingFeatures-1.0.0.jar",
+  "sha256": "813a08bf31d8205075871666eca34dd3cffefa74f3d73a55cd3522251c644fee",
+  "result": "green check: l/M/x trojan not detected",
+  "scope": "Only the specific l/M/x signature; not a general malware certification"
+}

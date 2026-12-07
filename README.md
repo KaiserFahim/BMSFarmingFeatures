@@ -53,3 +53,6 @@ With JDK 25 and Maven, run `mvn package`. The build uses the Paper API as a prov
 The original basic models/textures come from Xiao-MoMi's [Custom-Crops Basic Pack](https://github.com/Xiao-MoMi/Custom-Crops/blob/main/CustomCrops_3.6_Basic_Pack.zip). They are supplied without artistic alteration; fertilizer model references are adapted to existing item IDs. The GPL-3.0 license and upstream credit are retained. Paid Playbox art is not included.
 
 The scanner record states the exact JAR hash and the result of the requested [Trojan Scanner](https://trojan-scanner.ajg0702.us/). That website checks the particular `l/M/x` signature, not every possible form of malware.
+
+
+Shop layout: Custom Farming now contains the six equipment products directly alongside the existing pots, watering can, guide and 12 seeds. There is no separate Farming Equipment button. The combined menu uses the internal path `market/farming_equipment` so the controller continues synchronizing prices, icons and feature switches.
